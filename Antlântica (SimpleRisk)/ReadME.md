@@ -96,9 +96,6 @@ I identified 15 risk scenarios using the asset → risk approach. The list is no
 
 In the Excel workbook, each scenario has a short title that describes the risk, its type, the vulnerability, a description (cause, event and consequence) and the affected assets. In SimpleRisk, the **Subject** field holds the vulnerability and the **Risk Assessment** field holds the description. I also linked each risk to the affected assets and to SimpleRisk's built-in risk and threat catalogues.
 
-Risk list on SimpleRisk:
-![Review Risk](./Screenshots/Review%20Risk.png)
-
 Example:
 
  - **Risk (Excel):** Ransomware
@@ -184,12 +181,6 @@ Work completed:
 - One scenario can affect several assets, so grouping them avoids duplicated risks.
 - Defining the scoring scales first makes the scores easier to justify.
 
-### 11.3 Next Steps
-
-- Plan mitigation for the risks in SimpleRisk, starting with the Critical and High ones. The 15 risks still need mitigation and review.
-- Define the residual risk after treatment.
-- Map the risks to controls, for example ISO/IEC 27001 Annex A.
-
-### 11.4 Final Thoughts
+### 11.3 Final Thoughts
 
 This project was a chance to focus on the part I found hardest in my first project: writing risk scenarios. It does not represent a complete risk assessment, but it helped me practise turning assets and vulnerabilities into clear, defensible risks.
